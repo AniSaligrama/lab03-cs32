@@ -10,7 +10,7 @@ class PreMadeItem: public IceCreamItem{
 	std::string name;
 public:
 	PreMadeItem(std::string name, std::string size);
-	virtual ~PreMadeItem();
+	virtual ~PreMadeItem() = default;
     std::string composeItem();
     double getPrice();
 	

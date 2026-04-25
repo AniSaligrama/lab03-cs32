@@ -15,7 +15,7 @@ int main() {
 
 	PreMadeItem* item1 = new PreMadeItem("Chewy Gooey", "small");
 	order1.addItem(item1);
-	PreMadeItem* item2 = new PreMadeItem("small");
+	CustomItem* item2 = new CustomItem("small");
 	item2->addTopping("mochi");
 	order1.addItem(item2);
 
@@ -36,12 +36,12 @@ Total: $7.40\n";
  	delete item2;
 
  	IceCreamOrder order2;
- 	PreMadeItem* item3 = new PreMadeItem("large");
+ 	CustomItem* item3 = new CustomItem("large");
  	item3->addTopping("almonds");
  	item3->addTopping("granola");
  	item3->addTopping("walnuts");
  	order2.addItem(item3);
- 	PreMadeItem* item4 = new PreMadeItem("medium");
+ 	CustomItem* item4 = new CustomItem("medium");
  	item4->addTopping("snickers");
  	item4->addTopping("snickers");
  	item4->addTopping("snickers");
@@ -71,7 +71,7 @@ Total: $13.90\n";
 	order3.addItem(item5);
 	PreMadeItem* item6 = new PreMadeItem("Banana Slamma", "medium");
 	order3.addItem(item6);
-	PreMadeItem* item7 = new PreMadeItem("medium");
+	CustomItem* item7 = new CustomItem("medium");
 	item7->addTopping("cherries");
 	item7->addTopping("sprinkles");
 	item7->addTopping("sprinkles");

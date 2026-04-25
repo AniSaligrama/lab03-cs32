@@ -1,5 +1,6 @@
 #include "CustomItem.h"
 #include <sstream>
+#include <iomanip>
 
 
 CustomItem::CustomItem(std::string size) : IceCreamItem(size){}
@@ -13,21 +14,23 @@ void CustomItem::addTopping(std::string topping){
     auto thing = toppings.find(topping);
     if(thing != toppings.end()){
         (*thing).second++;
+        return;
     }
     toppings.insert({topping, 1});
+    toppingNames.push_back(topping);
 }
 
 std::string CustomItem::composeItem(){
     std::stringstream oss;
     oss << "Custom Size: "  << this->size << "\n";
-    oss << "Toppings: \n";
-    for(auto topping : toppings){
-        auto name = topping.first;
-        auto oz = topping.second;
+    oss << "Toppings:\n";
+    for(auto name : toppingNames){
+        
+        int oz = toppings[name];
     
         oss << name << ": " << oz << " oz\n";
     }
-    oss << "Price: $" << this->price;
+    oss << "Price: $" << std::fixed << std::setprecision(2) << this->price << "\n";
     return oss.str();
 }
 
