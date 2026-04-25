@@ -4,6 +4,8 @@
 #include <vector>
 #include <string>
 #include "IceCreamItem.h"
+#include "CustomItem.h"
+#include "PreMadeItem.h"
 
 class IceCreamOrder {
 public:

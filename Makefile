@@ -1,6 +1,6 @@
 # Makefile
 
-CXX=clang++
+CXX=g++
 
 CXXFLAGS = -std=c++11 -Wall -Wextra -Wno-unused-parameter -Wno-unused-private-field
 
@@ -27,4 +27,5 @@ tests: ${BINARIES}
 	./testIceCreamOrder4
 
 clean:
-	/bin/rm -f ${BINARIES} *.o
+	-/bin/rm -f ${BINARIES} *.o
+	- del /f /q "*.o" "*.exe"
